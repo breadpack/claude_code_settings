@@ -1,0 +1,23 @@
+# 민감 정보 - 절대 공유 금지
+config.json
+.credentials.json
+.anthropic/
+
+# 캐시 및 임시 파일
+cache/
+debug/
+file-history/
+history.jsonl
+ide/
+paste-cache/
+plans/
+projects/
+shell-snapshots/
+stats-cache.json
+statsig/
+telemetry/
+todos/
+plugins/
+
+# 임시 파일
+tmpclaude-*

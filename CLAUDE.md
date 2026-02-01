@@ -13,3 +13,9 @@
   - SOLID 원칙에 따라 class 리팩토링을 통해 코드를 분리한다.
   - class, struct 별로 파일을 분리한다.
   - partial class를 사용하여 파일을 분리한다.
+
+## Test Execution
+
+- TUnit 테스트를 실행할 때는 반드시 `tunit-test-runner` 에이전트를 사용해야 한다.
+- 직접 `dotnet test` 명령어를 실행하지 말고, Task 도구의 `subagent_type=tunit-test-runner`를 사용하여 테스트를 실행한다.
+- 테스트 실행 요청 예시: "테스트 실행", "단위 테스트", "TUnit 테스트" 등

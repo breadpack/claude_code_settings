@@ -21,3 +21,6 @@ plugins/
 
 # 임시 파일
 tmpclaude-*
+tasks
+exact_lines.txt
+remaining_lines.txt
